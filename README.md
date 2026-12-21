@@ -1,9 +1,7 @@
 ## Fabrication and Characterisation of Resistive Plate Chambers (RPCs)
 
-This repository contains the project report, presentation, and analysis files from my summer internship project on the **Fabrication and Characterisation of Resistive Plate Chambers (RPCs)**, carried out at the National Institute of Science Education and Research (NISER), Bhubaneswar, in 2024.
-
-This project was carried out under the guidance of **Prof. Bedangadas Mohanty** and **Dr. Raveendrababu Karnam** at the Centre for Medical and Radiation Physics (CMRP), NISER, Bhubaneswar.
-
+This repository contains the project report, presentation, and analysis files from my summer internship project on the **Fabrication and Characterisation of Resistive Plate Chambers (RPCs)**, carried out under the guidance of **Prof. Bedangadas Mohanty** and **Dr. Raveendrababu Karnam** at the Centre for Medical and Radiation Physics (CMRP), NISER, Bhubaneswar in 2024.
+ 
 ### About the Project
 
 Resistive Plate Chambers (RPCs) are gaseous particle detectors widely used in particle physics experiments, particularly for detecting cosmic ray muons.
